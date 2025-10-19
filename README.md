@@ -9,10 +9,10 @@
 
 El propósito principal de este proyecto es **aprender y experimentar** con la automatización mediante inteligencia artificial, aplicando conceptos de:
 
-- 🔹 Visión por computadora  
-- 🔹 Reconocimiento de patrones  
-- 🔹 Automatización de tareas repetitivas  
-- 🔹 Simulación de acciones humanas  
+ 🔹 Visión por computadora  
+ 🔹 Reconocimiento de patrones  
+ 🔹 Automatización de tareas repetitivas  
+ 🔹 Simulación de acciones humanas  
 
 💡 En este caso, el proyecto se enfoca en el **minijuego de pesca** dentro de *Albion Online*, como un entorno de prueba controlado.
 
