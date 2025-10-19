@@ -1,0 +1,10 @@
+opencv-python
+pyautogui
+mss
+torch
+torchvision
+matplotlib
+numpy
+pandas
+pillow
+tqdm

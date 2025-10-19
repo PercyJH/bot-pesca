@@ -35,3 +35,19 @@ El propósito principal de este proyecto es **aprender y experimentar** con la a
    ```bash
    git clone https://github.com/byPerchas/bot-pesca.git
    cd bot-pesca
+
+2. Crea y activa el entorno virtual (recomendado):
+   ```bash
+   python -m venv venv
+   # En Windows (PowerShell o Git Bash)
+   source venv/Scripts/activate
+   # En Linux/MacOS
+   source venv/bin/activate
+ 
+3. Instala las dependencias del proyecto:
+   ```bash
+   pip install -r requirements.txt
+
+3. Ejecuta el programa:
+   ```bash
+   python -m src.main

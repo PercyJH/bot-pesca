@@ -1,0 +1,36 @@
+# Entorno virtual
+venv/
+
+# Archivos temporales
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+
+# Configuración del sistema / IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Datos de entrenamiento y outputs grandes
+/data/raw/
+data/processed/
+models/checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Archivos de entorno o API Keys
+.env
+*.env
+
+# Archivos generados automáticamente
+*.bak
+*.swp
+
+# Archivos de prueba
+*.pytest_cache/
+.cache/
